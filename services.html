@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | Iron &amp; Oak Roofing and Restoration — Dayton, OH</title>
+  <meta name="description" content="Explore Bathroom Remodel, Vinyl Siding, and Bathrooms Tiles and Stone services in Dayton, OH from Iron &amp; Oak Roofing and Restoration at 7177 N Springboro Pike. Call (937) 979-0100." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-light: #ffffff;
+      --bg-soft: #f8fafc;
+      --border-light: #e2e8f0;
+      --text-dark: #0f172a;
+      --text-muted: #475569;
+      --accent-amber: #b45309;
+      --accent-amber-hover: #92400e;
+      --accent-amber-tint: #fef3c7;
+      --max-width: 1240px;
+      --header-h: 88px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    html, body {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    /* --- HEADER --- */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: var(--header-h);
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-light);
+      box-shadow: 0 2px 14px rgba(15, 23, 42, 0.04);
+      z-index: 1000;
+    }
+
+    .header-inner {
+      max-width: var(--max-width);
+      width: 100%;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-dark);
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      height: 56px;
+      width: 56px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .brand-name {
+      font-size: 0.92rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--text-dark);
+      line-height: 1.2;
+      max-width: 210px;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--accent-amber);
+    }
+
+    .header-phone {
+      background: var(--text-dark);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 6px;
+      white-space: nowrap;
+      transition: background-color 0.2s ease;
+    }
+
+    .header-phone:hover {
+      background: var(--accent-amber);
+    }
+
+    /* --- SHARED BUTTONS & CONTAINERS --- */
+    .page-container {
+      max-width: var(--max-width);
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-amber);
+      background: var(--accent-amber-tint);
+      padding: 6px 12px;
+      border-radius: 4px;
+      margin-bottom: 14px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--accent-amber);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 14px 24px;
+      border-radius: 6px;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-amber-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      background: #ffffff;
+      color: var(--text-dark);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 14px 22px;
+      border: 1px solid var(--border-light);
+      border-radius: 6px;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--text-dark);
+      background: var(--bg-soft);
+    }
+
+    /* --- SERVICES HERO + CORE CARDS --- */
+    .io-services-section {
+      position: relative;
+      width: 100%;
+      padding-top: calc(var(--header-h) + 56px);
+      padding-bottom: 88px;
+      background-color: var(--bg-soft);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .io-services-header {
+      max-width: 780px;
+      margin-bottom: 44px;
+    }
+
+    .io-services-heading {
+      font-size: clamp(1.9rem, 3.5vw, 2.85rem);
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+      color: var(--text-dark);
+      margin-bottom: 14px;
+    }
+
+    .io-services-subtext {
+      font-size: 1.02rem;
+      color: var(--text-muted);
+      line-height: 1.72;
+    }
+
+    .io-services-subtext strong {
+      color: var(--text-dark);
+    }
+
+    .io-services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+      width: 100%;
+    }
+
+    .io-service-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-top: 4px solid var(--accent-amber);
+      border-radius: 12px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .io-service-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 34px rgba(15, 23, 42, 0.08);
+    }
+
+    .io-service-index {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .io-service-title {
+      font-size: 1.38rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+
+    .io-service-desc {
+      font-size: 0.96rem;
+      color: var(--text-muted);
+      line-height: 1.68;
+      margin-bottom: 18px;
+    }
+
+    .io-service-desc strong {
+      color: var(--text-dark);
+    }
+
+    .io-service-checklist {
+      list-style: none;
+      border-top: 1px solid var(--border-light);
+      padding-top: 16px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex-grow: 1;
+    }
+
+    .io-service-checklist li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 0.88rem;
+      color: var(--text-dark);
+      font-weight: 500;
+    }
+
+    .io-service-checklist li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 7px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-amber);
+    }
+
+    .io-service-inline-link {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--accent-amber);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .io-service-inline-link:hover {
+      color: var(--accent-amber-hover);
+      text-decoration: underline;
+    }
+
+    .io-services-cta-bar {
+      margin-top: 40px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* --- 4-STEP PROCESS SECTION --- */
+    .process-section {
+      padding: 88px 0;
+      background-color: var(--bg-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .section-header-block {
+      max-width: 740px;
+      margin-bottom: 44px;
+    }
+
+    .section-heading {
+      font-size: clamp(1.75rem, 3vw, 2.45rem);
+      font-weight: 800;
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+      color: var(--text-dark);
+      margin-bottom: 12px;
+    }
+
+    .section-subtext {
+      font-size: 1rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .process-step {
+      background: var(--bg-soft);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .step-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--accent-amber);
+      background: var(--accent-amber-tint);
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 14px;
+    }
+
+    .process-step h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+
+    .process-step p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    /* --- DAYTON COVERAGE & FAQ SECTION --- */
+    .coverage-faq-section {
+      padding: 88px 0;
+      background-color: var(--bg-soft);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .coverage-faq-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 44px;
+      align-items: start;
+    }
+
+    .coverage-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 30px;
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.04);
+    }
+
+    .coverage-card h2 {
+      font-size: clamp(1.55rem, 2.5vw, 2.05rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: var(--text-dark);
+      margin-bottom: 12px;
+    }
+
+    .coverage-card p {
+      font-size: 0.96rem;
+      color: var(--text-muted);
+      line-height: 1.68;
+      margin-bottom: 18px;
+    }
+
+    .zone-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .zone-pill {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      background: var(--bg-soft);
+      border: 1px solid var(--border-light);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 22px;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary::after {
+      content: "+";
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--accent-amber);
+      flex-shrink: 0;
+    }
+
+    .faq-item[open] summary::after {
+      content: "−";
+    }
+
+    .faq-answer {
+      padding: 0 22px 18px 22px;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      line-height: 1.68;
+      border-top: 1px solid var(--border-light);
+      padding-top: 14px;
+    }
+
+    /* --- FOOTER --- */
+    .site-footer {
+      position: relative;
+      width: 100%;
+      background-color: var(--bg-light);
+      padding: 76px 0 32px 0;
+    }
+
+    .footer-container {
+      max-width: var(--max-width);
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr 0.75fr 1.15fr;
+      gap: 36px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--border-light);
+      align-items: start;
+    }
+
+    .footer-brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-dark);
+      margin-bottom: 14px;
+    }
+
+    .footer-logo {
+      height: 58px;
+      width: 58px;
+      object-fit: contain;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .footer-brand-name {
+      font-size: 0.92rem;
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--text-dark);
+    }
+
+    .footer-tagline {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .footer-tagline strong {
+      color: var(--text-dark);
+    }
+
+    .footer-heading {
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-dark);
+      margin-bottom: 16px;
+    }
+
+    .footer-address {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+
+    .footer-contact-link {
+      display: block;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--accent-amber);
+      text-decoration: none;
+      margin-bottom: 8px;
+      word-break: break-word;
+    }
+
+    .footer-contact-link:hover {
+      color: var(--accent-amber-hover);
+      text-decoration: underline;
+    }
+
+    .footer-menu-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-nav-link {
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .footer-nav-link:hover {
+      color: var(--accent-amber);
+    }
+
+    .footer-map-box {
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      overflow: hidden;
+      background: #ffffff;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.04);
+      line-height: 0;
+    }
+
+    .footer-map-box iframe {
+      width: 100%;
+      height: 210px;
+      display: block;
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .footer-credit-link {
+      color: var(--text-dark);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .footer-credit-link:hover {
+      color: var(--accent-amber);
+      text-decoration: underline;
+    }
+
+    /* --- RESPONSIVE --- */
+    @media (max-width: 1080px) {
+      .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .header-phone { display: none; }
+      .io-services-grid,
+      .coverage-faq-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-menu { gap: 14px; }
+      .nav-link { font-size: 0.78rem; }
+      .brand-name { display: none; }
+      .io-services-section,
+      .process-section,
+      .coverage-faq-section {
+        padding-top: 64px;
+        padding-bottom: 64px;
+      }
+      .io-services-section {
+        padding-top: calc(var(--header-h) + 36px);
+      }
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+      .io-service-card,
+      .coverage-card {
+        padding: 22px;
+      }
+      .site-footer {
+        padding: 56px 0 28px 0;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding-bottom: 36px;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-link">
+        <img
+          src="https://ironandoakroofingandrestoration.wordpress.com/wp-content/uploads/2026/09/ef2dc5f8-e3be-40f6-a335-f546ed63474c-removebg-preview.png?w=198&h=198&allow_lossy=1"
+          alt="Iron &amp; Oak Roofing and Restoration Logo"
+          class="brand-logo"
+        />
+        <span class="brand-name">Iron &amp; Oak Roofing and Restoration</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link active">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="tel:9379790100" class="header-phone">(937) 979-0100</a>
+    </div>
+  </header>
+
+  <!-- SECTION 1: CORE SERVICES -->
+  <section id="services-section" class="io-services-section">
+    <div class="page-container">
+      <div class="io-services-header">
+        <span class="section-eyebrow">Iron &amp; Oak Roofing and Restoration &bull; Dayton, OH</span>
+        <h1 class="io-services-heading">Bathroom &amp; Exterior Craftsmanship in Dayton.</h1>
+        <p class="io-services-subtext">
+          At <strong>Iron &amp; Oak Roofing and Restoration</strong> (7177 N Springboro Pike, Dayton, OH 45419), we help Dayton homeowners upgrade and protect their properties with <strong>Bathroom Remodel</strong>, <strong>Vinyl Siding</strong>, and <strong>Bathrooms Tiles and Stone</strong>.
+        </p>
+      </div>
+
+      <div class="io-services-grid">
+
+        <!-- Service 1: Bathroom Remodel -->
+        <article class="io-service-card">
+          <div>
+            <span class="io-service-index">01 // INTERIOR RENOVATION</span>
+            <h2 class="io-service-title">Bathroom Remodel</h2>
+            <p class="io-service-desc">
+              Practical, refreshed bathroom spaces across Dayton, OH—covering updated layouts, vanities, shower enclosures, lighting, and moisture-smart finishes built for daily comfort and lasting value.
+            </p>
+          </div>
+          <ul class="io-service-checklist">
+            <li>Vanity, countertop, and fixture upgrades</li>
+            <li>Tub-to-shower &amp; enclosure improvements</li>
+            <li>Moisture-conscious layout &amp; finish planning</li>
+          </ul>
+          <a href="contact.html" class="io-service-inline-link">Request Bathroom Estimate &rarr;</a>
+        </article>
+
+        <!-- Service 2: Vinyl Siding -->
+        <article class="io-service-card">
+          <div>
+            <span class="io-service-index">02 // EXTERIOR PROTECTION</span>
+            <h2 class="io-service-title">Vinyl Siding</h2>
+            <p class="io-service-desc">
+              Clean, weather-resistant <strong>Vinyl Siding</strong> installation and storm-damage replacements that shield your home from Ohio wind and rain while boosting curb appeal with low-maintenance color options.
+            </p>
+          </div>
+          <ul class="io-service-checklist">
+            <li>Full siding installation &amp; damaged panel replacement</li>
+            <li>Trim, soffit, and corner detailing</li>
+            <li>Low-maintenance protection against Ohio weather</li>
+          </ul>
+          <a href="contact.html" class="io-service-inline-link">Request Siding Estimate &rarr;</a>
+        </article>
+
+        <!-- Service 3: Bathrooms Tiles and Stone -->
+        <article class="io-service-card">
+          <div>
+            <span class="io-service-index">03 // STONE &amp; TILE WORK</span>
+            <h2 class="io-service-title">Bathrooms Tiles and Stone</h2>
+            <p class="io-service-desc">
+              Precision floor, wall, and shower surround work using durable porcelain, ceramic, and natural stone—aligned cleanly with waterproof backing and crisp grout lines that hold up over time.
+            </p>
+          </div>
+          <ul class="io-service-checklist">
+            <li>Shower walls, niches, and bathroom floors</li>
+            <li>Porcelain, ceramic, and natural stone surfaces</li>
+            <li>Proper substrate prep &amp; clean grout finishing</li>
+          </ul>
+          <a href="contact.html" class="io-service-inline-link">Request Tile &amp; Stone Estimate &rarr;</a>
+        </article>
+
+      </div>
+
+      <div class="io-services-cta-bar">
+        <a
+          href="https://www.google.com/search?kgmid=/g/11zf74nsyl&zx=1796326235620"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary"
+        >
+          View Dayton Business Profile
+        </a>
+        <a href="tel:9379790100" class="btn-secondary">Call (937) 979-0100</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: HOW A PROJECT MOVES FORWARD -->
+  <section class="process-section">
+    <div class="page-container">
+      <div class="section-header-block">
+        <span class="section-eyebrow">Our Process</span>
+        <h2 class="section-heading">Four Clear Steps From Walkthrough to Finish.</h2>
+        <p class="section-subtext">
+          Every project is handled with steady communication and practical planning so you know what is happening on your property at every stage.
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-step">
+          <span class="step-badge">STEP 01</span>
+          <h3>On-Site Assessment</h3>
+          <p>We inspect your bathroom space or exterior siding/stone condition and discuss what matters most to you.</p>
+        </article>
+
+        <article class="process-step">
+          <span class="step-badge">STEP 02</span>
+          <h3>Clear Project Scope</h3>
+          <p>You get straightforward recommendations, material options, and transparent pricing before work starts.</p>
+        </article>
+
+        <article class="process-step">
+          <span class="step-badge">STEP 03</span>
+          <h3>Skilled Installation</h3>
+          <p>Our crew completes your <strong>Bathroom Remodel</strong>, <strong>Vinyl Siding</strong>, or <strong>Bathrooms Tiles and Stone</strong> work cleanly.</p>
+        </article>
+
+        <article class="process-step">
+          <span class="step-badge">STEP 04</span>
+          <h3>Final Walkthrough</h3>
+          <p>We review the finished work together, tidy up the site, and make sure everything meets your expectations.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: DAYTON SERVICE AREA & FREQUENT QUESTIONS -->
+  <section class="coverage-faq-section">
+    <div class="page-container">
+      <div class="coverage-faq-grid">
+
+        <!-- Left: Local Coverage -->
+        <div class="coverage-card">
+          <span class="section-eyebrow">Local Dayton Service Area</span>
+          <h2>Serving 45419 &amp; Greater Dayton, OH.</h2>
+          <p>
+            Operating out of <strong>7177 N Springboro Pike, Dayton, OH 45419</strong>, we work with homeowners and property managers across Dayton and nearby neighborhoods.
+          </p>
+          <div class="zone-pills">
+            <span class="zone-pill">Dayton, OH</span>
+            <span class="zone-pill">45419 Corridor</span>
+            <span class="zone-pill">N Springboro Pike</span>
+            <span class="zone-pill">Miami Valley</span>
+          </div>
+          <div class="io-services-cta-bar" style="margin-top: 0;">
+            <a href="contact.html" class="btn-primary">Schedule an Estimate</a>
+            <a href="mailto:RCompton335@gmail.com" class="btn-secondary">Email Us</a>
+          </div>
+        </div>
+
+        <!-- Right: Common Questions -->
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Can you handle both bathroom tile/stone and full bathroom updates?</summary>
+            <div class="faq-answer">
+              Yes. Whether you need a targeted <strong>Bathrooms Tiles and Stone</strong> refresh for a shower or floor or a broader <strong>Bathroom Remodel</strong>, we scope the work to fit your space and budget.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you replace damaged sections of Vinyl Siding after storms?</summary>
+            <div class="faq-answer">
+              Yes. We inspect wind or impact wear on your exterior, address underlying trim or moisture concerns, and install matching or upgraded <strong>Vinyl Siding</strong> cleanly.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I get a quote for my property in Dayton?</summary>
+            <div class="faq-answer">
+              Call us directly at <a href="tel:9379790100" style="color: var(--accent-amber); font-weight: 700; text-decoration: none;">(937) 979-0100</a>, email <a href="mailto:RCompton335@gmail.com" style="color: var(--accent-amber); font-weight: 700; text-decoration: none;">RCompton335@gmail.com</a>, or visit our <a href="contact.html" style="color: var(--accent-amber); font-weight: 700; text-decoration: none;">Contact page</a> to set up a visit.
+            </div>
+          </details>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+
+        <!-- Column 1: Logo -->
+        <div class="footer-col">
+          <a href="index.html" class="footer-brand-link">
+            <img
+              src="https://ironandoakroofingandrestoration.wordpress.com/wp-content/uploads/2026/09/ef2dc5f8-e3be-40f6-a335-f546ed63474c-removebg-preview.png?w=198&h=198&allow_lossy=1"
+              alt="Iron &amp; Oak Roofing and Restoration Logo"
+              class="footer-logo"
+            />
+            <span class="footer-brand-name">Iron &amp; Oak Roofing and Restoration</span>
+          </a>
+          <p class="footer-tagline">
+            Dependable roofing, storm restoration, <strong>Bathroom Remodel</strong>, <strong>Vinyl Siding</strong>, and <strong>Bathrooms Tiles and Stone</strong> in Dayton, OH.
+          </p>
+        </div>
+
+        <!-- Column 2: Contact Us -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact Us</h3>
+          <p class="footer-address">
+            7177 N Springboro Pike,<br />
+            Dayton, OH 45419
+          </p>
+          <a href="tel:9379790100" class="footer-contact-link">(937) 979-0100</a>
+          <a href="mailto:RCompton335@gmail.com" class="footer-contact-link">RCompton335@gmail.com</a>
+        </div>
+
+        <!-- Column 3: Menus -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Menus</h3>
+          <ul class="footer-menu-list">
+            <li><a href="index.html" class="footer-nav-link">Home</a></li>
+            <li><a href="about.html" class="footer-nav-link">About</a></li>
+            <li><a href="services.html" class="footer-nav-link">Services</a></li>
+            <li><a href="contact.html" class="footer-nav-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Embedded Map -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Dayton Location Map</h3>
+          <div class="footer-map-box">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d392978.84295224084!2d-84.16664195!3d39.69139395!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6199ec078d40f4cb%3A0xf405109b99211b9a!2sIron%20%26%20Oak%20roofing%20and%20restoration!5e0!3m2!1sen!2s!4v1796333650585!5m2!1sen!2s"
+              width="100%"
+              height="210"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              title="Iron &amp; Oak Roofing and Restoration Dayton OH Map"
+            ></iframe>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Iron &amp; Oak Roofing and Restoration. All rights reserved.</span>
+        <span>
+          Designed &amp; Optimized by
+          <a href="https://therankinggeeks.ai/" target="_blank" rel="noopener noreferrer" class="footer-credit-link">The Ranking Geeks</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
